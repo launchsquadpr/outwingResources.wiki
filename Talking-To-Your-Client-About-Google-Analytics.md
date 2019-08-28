@@ -1,5 +1,4 @@
-*[Home](https://github.com/launchsquadpr/betaResources/wiki/) > [Talking To Your Client About Google Analytics](https://github.com/launchsquadpr/lsippublic/wiki/Client-Guides) > [Getting Google Analytics Access From the Client](https://github.com/launchsquadpr/betaResources/wiki/Talking-To-Clients-About-Google-Analytics)*
-
+*[Home](https://github.com/launchsquadpr/betaResources/wiki/) > [Talking To Your Client About Google Analytics](https://github.com/launchsquadpr/betaResources/wiki/Talking-To-Clients-About-Google-Analytics)*
 Google Analytics is a website tracking program that most clients have installed on their site. It allows them to see where their visitors are coming from and what actions they take once on their site.
 
 Here's a basic template of what to hit on when asking for Google Analytics access from the client
