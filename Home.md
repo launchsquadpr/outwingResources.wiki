@@ -18,5 +18,5 @@ Welcome to the LaunchSquad Intelligence Platform (LSIP)Beta wiki! Here you can f
 
 If you have any questions, please feel free to reach out to
 
-- **Adam Severance**:[aseverance@launchsquad.com](mailto:aseverance@launchsquad.com)
-- **Aaron Goldberg**:[agoldberg@launchsquad.com](mailto:agoldberg@launchsquad.com) 
+- **Adam Severance**: [aseverance@launchsquad.com](mailto:aseverance@launchsquad.com)
+- **Aaron Goldberg**: [agoldberg@launchsquad.com](mailto:agoldberg@launchsquad.com) 
