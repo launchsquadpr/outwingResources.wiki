@@ -1,4 +1,4 @@
-*[Home](https://github.com/launchsquadpr/lsippublic/wiki/) > [Beta Resources](https://github.com/launchsquadpr/lsippublic/wiki/Beta-Resources)*
+*[Home](https://github.com/launchsquadpr/Beta-Resource/wiki/) > [Beta Resources](https://github.com/launchsquadpr/Beta-Resources/wiki/)*
 
 <p align="center">
 <img src="https://cl.ly/070f0d2p330A/LSIP%20New%20Biz%20Mockup_2.png" width="500">
