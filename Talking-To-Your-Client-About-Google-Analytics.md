@@ -1,11 +1,12 @@
 *[Home](https://github.com/launchsquadpr/betaResources/wiki/) > [Talking To Your Client About Google Analytics](https://github.com/launchsquadpr/betaResources/wiki/Talking-To-Clients-About-Google-Analytics)*
-Google Analytics is a website tracking program that most clients have installed on their site. It allows them to see where their visitors are coming from and what actions they take once on their site.
+
+Google Analytics is a website tracking program that most clients will installed on their website. It allows them to see where their visitors are coming from and what actions they take once on their site.
 
 Here's a basic template of what to hit on when asking for Google Analytics access from the client
 
 > Hi,
 >
-> Our in house media monitoring and reporting tool, the LaunchSquad Intelligence Platform, has a Google Analytics Integration that would enable us to track visitors to your site and tie them back to specific pieces of press coverage (e.g. "This New York Times piece drove 107 direct visitors to your site, they spent an average of 2 minutes reading before leaving, and 24 of them signed up for your email newsletter").
+> Our media monitoring and reporting tool has a Google Analytics Integration that enables us to track visitors to your site and tie them back to specific pieces of press coverage (e.g. "This New York Times piece drove 107 direct visitors to your site, they spent an average of 2 minutes reading before leaving, and 24 of them signed up for your email newsletter").
 >
 > While site traffic is only one piece of what makes an article impactful, it's a helpful metric to track and we can use visitor behavior to help inform which publications we pitch, what type of messaging to use, and how to better optimize the site and conversion funnel. On a broader level, integrating with Google Analytics allows us to explore questions like:
 > - Is our news coverage driving people to engage with your website?
