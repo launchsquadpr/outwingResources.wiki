@@ -8,7 +8,7 @@
 <strong><a href="http://intelligence.launchsquad.com" target="_blank">http://intelligence.launchsquad.com</a></strong>
 </p>
 
-Welcome to the LaunchSquad Intelligence Platform (LSIP)Beta wiki! Here you can find all the guides, FAQs, and documentation resources needed to track and measure your PR programs using the LSIP. 
+Welcome to the LaunchSquad Intelligence Platform (LSIP) Beta wiki! Here you can find all the guides, FAQs, and documentation resources needed to track and measure your PR programs using the LSIP. 
 
 - [How to Create a new Client Dashboard](https://github.com/launchsquadpr/betaResources/wiki/Creating-a-New-Client-Dashboard)
 - [How To Talk to Your Client About Google Analytics Access](https://github.com/launchsquadpr/betaResources/wiki/Talking-To-Your-Client-About-Google-Analytics)
