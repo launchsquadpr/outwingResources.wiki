@@ -1,4 +1,4 @@
-*[Home](https://github.com/launchsquadpr/betaResources/wiki/) > [How To Add Competitor Tracking For Your Client](https://github.com/launchsquadpr/betaResources/wiki/How-To-Add-Competitor-Tracking-For-Your-Client)*
+*[Home](https://github.com/launchsquadpr/betaResources/wiki/) > [How To Add Competitor Tracking For Your Client](https://github.com/launchsquadpr/betaResources/wiki/How-To-Add-Competitor-Tracking)*
 
 ### Table of Contents:
 - [Overview](#overview)
