@@ -1,6 +1,6 @@
 *[Home](https://github.com/launchsquadpr/betaResources/wiki/) > [Creating a New Client Dashboard](https://github.com/launchsquadpr/betaResources/wiki/Creating-a-New-Client-Dashboard)*
 
-To add a new client to the LSIP, using [this Google Form](https://docs.google.com/a/launchsquad.com/forms/d/e/1FAIpQLSfkgyyEn2-9M-DwwtteIZy38t08ssByIcJvcrgmKCCENdciIQ/viewform). To submit all needed information.
+Below is a step-by-step walkthrough on how to upload all needed information to [this Google Form](https://docs.google.com/a/launchsquad.com/forms/d/e/1FAIpQLSfkgyyEn2-9M-DwwtteIZy38t08ssByIcJvcrgmKCCENdciIQ/viewform) and create a new client dashboard. 
 
 If you have any questions during the process please reach out to [Aaron Goldberg](mailto:agoldberg@launchsquad.com) or [Adam Severance](mailto:aseverance@launchsquad.com).
 
