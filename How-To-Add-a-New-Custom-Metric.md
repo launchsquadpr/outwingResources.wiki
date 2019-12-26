@@ -1,10 +1,10 @@
 *[Home](https://github.com/launchsquadpr/betaResources/wiki/) > [How To Add a New Custom Metric](https://github.com/launchsquadpr/betaResources/wiki/How-To-Add-a-New-Custom-Metric)*
 
-This page is for when your client account is already built, and you need to add additional custom metrics to track. This will work if you have no current custom metrics or if you have existing ones; there's no limit to the number of custom metrics you can track.
+This page is for when your client dashboard is already built and you need to add additional custom metrics to track. This will work if you have no current custom metrics or if you have existing ones; there's no limit to the number of custom metrics you can track.
 
-Create a new email or Slack Aaron Goldberg with the following information
+To get going, send an email with the below information to aseverance@launchsquad.com and agoldberg@launchsquad.com.
+
 * Question Name (e.g. "Driven vs. Organic?", "Publication Type", "Key Message")
-* Track For Competitors? (should be marked as Yes or No. If set as Yes this custom metric will show up as an option for all future articles in your competitor queue)
 * Possible Answers (you will be able to add additional answers on your own later on but you should list out all answers you know about now)
 
 Repeat this information for every new question you would like to add.
