@@ -1,8 +1,18 @@
 *[Home](https://github.com/launchsquadpr/betaResources/wiki/) > [Integrating Google Analytics](https://github.com/launchsquadpr/betaResources/wiki/Talking-To-Your-Client-About-Google-Analytics)*
 
-Google Analytics is a website tracking program that most clients will installed on their website. It allows them to see where their visitors are coming from and what actions they take once on their site.
+Google Analytics is a website tracking program that empowers brands to see where their visitors are coming from and what actions they take once on their site. It can help answer questions like—
+- Is our news coverage driving people to engage with your website?
+- Are the visitors who engage finding relevant information?
+- Are the visitors who engage converting to a lead/sale/customer/signup?
+- How do visitors from one publication compare to another? Are visitors coming from CNET more engaged than readers coming from The Verge?
 
-Here's a basic template of what to hit on when asking for Google Analytics access from the client
+To get this integration setup, we need **read-only** access granted to `jharrington@launchsquad.com` and `lsipadmin@launchsquad.com` for whichever View within your Google Analytics property you'd like to track. You can find Google's documentation on adding new users to Google Analytics [here](https://support.google.com/analytics/answer/1009702?hl=en).
+
+With this feature, we would only ever be accessing referral traffic directly through [Google Analytic's Official API](https://developers.google.com/analytics/devguides/reporting/core/v4/), we would not be able to edit or overwrite any existing parts of your setup, and all information will be kept fully confidential. Additionally, we never track or store any information around overall site traffic or sales volume.
+
+
+
+If you are an agency looking to integrate a client's GA, here's a basic template of what to hit on when asking for Google Analytics access from the client
 
 > Hi,
 >
