@@ -1,4 +1,4 @@
-*[Home](https://github.com/launchsquadpr/betaResources/wiki/) > [Talking To Your Client About Google Analytics](https://github.com/launchsquadpr/betaResources/wiki/Talking-To-Your-Client-About-Google-Analytics)*
+*[Home](https://github.com/launchsquadpr/betaResources/wiki/) > [Integrating Google Analytics](https://github.com/launchsquadpr/betaResources/wiki/Talking-To-Your-Client-About-Google-Analytics)*
 
 Google Analytics is a website tracking program that most clients will installed on their website. It allows them to see where their visitors are coming from and what actions they take once on their site.
 
