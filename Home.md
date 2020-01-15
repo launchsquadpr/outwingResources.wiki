@@ -12,7 +12,6 @@ Welcome to the LaunchSquad Intelligence Platform (LSIP) Beta wiki! Here you can 
 
 - [How to Create a new Client Dashboard](https://github.com/launchsquadpr/betaResources/wiki/Creating-a-New-Client-Dashboard)
 - [How To Talk to Your Client About Google Analytics Access](https://github.com/launchsquadpr/betaResources/wiki/Integrating-Google-Analytics)
-- [How To Integrate Google Analytics](https://github.com/launchsquadpr/betaResources/wiki/How-To-Add-Competitor-Tracking)
 - [How To Add a New Custom Metric For Your Team](https://github.com/launchsquadpr/betaResources/wiki/How-To-Add-a-New-Custom-Metric)
 
 If you have any questions, please feel free to reach out to
