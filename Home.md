@@ -10,7 +10,6 @@
 
 Welcome to the LaunchSquad Intelligence Platform (LSIP) Beta wiki! Here you can find all the guides, FAQs, and documentation resources needed to track and measure your PR programs using the LSIP. 
 
-- [How to Create a new Client Dashboard](https://github.com/launchsquadpr/betaResources/wiki/Creating-a-New-Client-Dashboard)
 - [How To Integrate Google Analytics Access](https://github.com/launchsquadpr/betaResources/wiki/Integrating-Google-Analytics)
 - [How To Add a New Custom Metric For Your Team](https://github.com/launchsquadpr/betaResources/wiki/How-To-Add-a-New-Custom-Metric)
 
