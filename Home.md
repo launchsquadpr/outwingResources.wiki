@@ -1,14 +1,10 @@
 *[Home](https://github.com/launchsquadpr/betaResources/wiki/) > [Beta Resources](https://github.com/launchsquadpr/betaResources/wiki/)*
 
 <p align="center">
-<img src="https://cl.ly/070f0d2p330A/LSIP%20New%20Biz%20Mockup_2.png" width="500">
+<strong><a href="http://www.outwingpr.com" target="_blank">http://www.outwingpr.com</a></strong>
 </p>
 
-<p align="center">
-<strong><a href="http://intelligence.launchsquad.com" target="_blank">http://intelligence.launchsquad.com</a></strong>
-</p>
-
-Welcome to the LaunchSquad Intelligence Platform (LSIP) Beta wiki! Here you can find all the guides, FAQs, and documentation resources needed to track and measure your PR programs using the LSIP. 
+Welcome to the Outwing wiki! Here you can find all the guides, FAQs, and documentation resources needed to track and measure your PR programs using Outwing. 
 
 - [How To Integrate Google Analytics Access](https://github.com/launchsquadpr/betaResources/wiki/Integrating-Google-Analytics)
 - [How To Add a New Custom Metric For Your Team](https://github.com/launchsquadpr/betaResources/wiki/How-To-Add-a-New-Custom-Metric)
